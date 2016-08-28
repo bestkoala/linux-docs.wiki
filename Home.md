@@ -1,1 +1,1 @@
-Welcome to the linux-docs wiki!
+**欢迎来到考拉的LINUX学习仓库！**
