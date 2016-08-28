@@ -38,21 +38,25 @@
 </pre>
 
 * 将test目录打包但test/service文件不打包
+
 <pre>
 	tar --exclude test/service -zcvf /tmp/test.tar.gz test/*
 </pre>
 
 * 只将test.tar.gz包中的service 文件解压
+
 <pre>
 	tar -zxvf test.tar.gz test/service
 </pre>
 
 * 只将 /tmp下 2016-08-26之后的文件打包
+
 <pre>
 	tar -N '2016-08-26' -zcvf tmp.tar.gz tmp
 </pre>
 
 * 将 *.txt 文件添加到 log.tar包中 (追加只适合tar带z参数压缩的无法追加)
+
 <pre>
 	tar -rf log.tar *.txt
 </pre>
